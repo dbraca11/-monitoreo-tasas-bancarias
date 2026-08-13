@@ -1,0 +1,11 @@
+stages:
+  - cron
+
+ejecutar_reporte_tasas:
+  stage: cron
+  image: curlimages/curl:latest
+  script:
+    - curl -s -X POST https://monitoreo-tasas-bancarias.onrender.com/ejecutar-cron
+  rules:
+    - if: '$CI_PIPELINE_SOURCE == "schedule"'
+    - if: '$CI_PIPELINE_SOURCE == "web"'
