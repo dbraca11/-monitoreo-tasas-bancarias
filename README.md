@@ -37,3 +37,23 @@ Un servicio automatizado desarrollado en Python y Flask que consulta en tiempo r
                        | Historial Local  |
                        |  (/tmp/*.json)   |
                        +------------------+
+
+
+🗺️ Roadmap de Mejoras
+[x] Integración de tasa oficial Dólar BCV y Euro BCV.
+
+[x] Integración de tasa promedio Binance P2P (USDT).
+
+[x] Cálculo de variación porcentual respecto a la lectura anterior.
+
+[x] Webhook activo para consultas manuales mediante comandos.
+
+[x] Endpoint dedicado /ejecutar-cron para ejecuciones silenciosas.
+
+[x] Automatización con GitLab CI/CD Pipeline Schedules.
+
+[ ] Próximamente: Guardado del historial en base de datos persistente (PostgreSQL / Supabase) para mantener métricas tras reinicios de Render.
+
+[ ] Próximamente: Generación de gráficas de tendencia semanal/mensual enviadas como imagen al chat.
+
+[ ] Próximamente: Alertas avanzadas de volatilidad si el dólar paralelo/oficial sube o baja más de un 3% en una sola lectura.
